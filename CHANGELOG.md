@@ -15,6 +15,22 @@ safety markers taken *before* large changes, not releases. They are left alone.
 
 ---
 
+## [1.2.3] — 2026-12-28
+
+Three factual corrections found in a content audit. Copy only; no code or layout change.
+
+### Fixed
+
+- **"View work samples" under Estée Lauder opened a Google 404.** The Drive folder no longer
+  resolves for a signed-out visitor (browser and `curl` both 404). `cv[2].link` is now empty in both
+  languages, so the link does not render. Restore it by setting a working URL.
+- **Serioxyl was dated April 2026.** The key visual on the same sheet reads "4 - 10.5.2026". The
+  date is now May 2026 / 05/2026 in the row, the sheet's tagline and its scope block.
+- **"125% · peak monthly sales KPI" was not the peak.** The Estée Lauder entry states 100–130% of
+  monthly KPIs. The figure is unchanged and now carries its source: TikTok sales KPI, Nov 2023.
+
+---
+
 ## [1.2.2] — 2026-10-14
 
 ### Fixed
