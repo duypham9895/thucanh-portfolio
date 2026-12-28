@@ -2,6 +2,11 @@
   "generations": [
     {
       "css": "index.4217b5f6.css",
+      "js": "index.ec068907.js",
+      "config": "config.10639fef.json"
+    },
+    {
+      "css": "index.4217b5f6.css",
       "js": "index.e3198a60.js",
       "config": "config.c7cb03b9.json"
     },
@@ -14,11 +19,6 @@
       "css": "index.ede95581.css",
       "js": "index.1cfaf7ff.js",
       "config": "config.c7cb03b9.json"
-    },
-    {
-      "css": "index.32e849e6.css",
-      "js": "index.37b28453.js",
-      "config": "config.7e45ebc1.json"
     },
     {
       "css": "index.b76acc61.css",
