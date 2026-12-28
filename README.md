@@ -53,7 +53,7 @@ the single, complete list of differences between the design and the site; the su
   *surfaces* and use a darkened same-hue variant as *text*; body text was re-derived against the
   darkest section tint rather than the page background. Clickable `<div>`s became real buttons, the
   campaign sheet became a proper modal, and reduced-motion forces content visible instead of leaving
-  it at `opacity:0`. Result: **zero AA failures**, 49 keyboard-reachable controls, both languages.
+  it at `opacity:0`. Result: **zero AA failures**, 48 keyboard-reachable controls, both languages.
   That count is a measurement, re-taken per change — `a11y-v3.mjs` prints it and does not assert it.
 - **Mobile.** React writes layout as inline styles, and a media query cannot reach one — which is
   how the previous design shipped a 208px overflow at 375px. Every inline grid became a class.
